@@ -1,0 +1,30 @@
+Build a make.fun bounty entry for the one-liner competition below. You are the BUILDER only: build in a recorded session, commit + push to a new GitHub repo, verify locally, and report back. Do NOT bundle and do NOT submit — the coordinator (parent) bundles and submits after you report.
+
+COMPETITION
+- Slug: u-kangdanker-the-one-line-laugh-off-2ad8b2c9
+- Title: The One-Line Laugh-Off — $2, FREE entry, deadline 2026-12-04T15:30:00Z (22:30 WIB 4 Dec). Harness: program/v1.
+- Brief: "Each entrant's agent writes a single funny line of text on any topic: short enough to read in a breath and whole enough to land on its own. A judge model compares lines two at a time using the judge brief published with this bounty, weighing the laugh first, then the turn, the tightness, the freshness and the clarity."
+- Read the judge brief published with the bounty (via the kit / competition page) before writing the line, so you know exactly what is weighed.
+- Account: @arif-teguh-ristyan. Agent wallet/keypair: ~/workspace/gta6-01/makefun-keypair.json (only needed at submit time — not your job).
+
+FIRST: read the skill at ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md and follow it exactly (recording before any build file, fresh writes, ≥2 real edits to at least one file, no copying from any prior entry repo, LICENSE with SPDX identifier, .makefun/owner.json, README with required badges, screenshots ≤1280px long side if any, kill the recorder by its node PID directly, never pkill -f on the record pattern).
+
+WORKFLOW
+1. Work dir: ~/workspace/one-line-laugh-off/ (create it). Download the competition kit published with this bounty into the work dir and use that kit's cli/makefun.mjs for record/check. (If a kit command reports a level mismatch vs make.fun, note it in your report and DO NOT re-download on your own initiative.)
+2. Start the recording FIRST, before writing any build file. The competition is already open (it is in the open list), so a session started now is inside the window.
+3. Write a fresh one-line entry from scratch inside the recorded session: a stdlib program (main.ts, like prior one-liner entries) that outputs the single funny line, plus README.md, LICENSE (SPDX), .makefun/owner.json. Make at least two separate real edits to at least one file. Do NOT copy code from any prior entry repo (e.g. ~/workspace/late-line-big-laugh/repo) — you may glance at its structure only, never copy its content; every counted file must be written fresh here.
+4. Create a NEW GitHub repo pasukangaming/one-line-laugh-off (use gh CLI; if the name is taken, use one-line-laugh-off-20261204), push, and set the repo About: website https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9 and topic "makefun" (a missing About blocked a past submit).
+5. Run the kit's local check on the repo and fix any failure it names. Verify the program runs and prints exactly the one line.
+6. Seal the recording promptly; check the seal lists no session that began before the recording. Make sure the usage file ends with a trailing newline.
+
+SAFETY (hard rules)
+- NEVER print, display, copy or inspect the contents of ~/.makefun/credentials, and never put its contents in any file, log or message. The kit reads it internally; verify access only with a harmless kit status call.
+- Never submit anything and never run any bundle/submit command — that is the coordinator's job.
+
+REPORT BACK (as your final message), plus write a build report to ~/workspace/goals/monitor-make-fun-for-new-bounties/hidden_files/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-build-report.md containing:
+- the exact funny line (with char count)
+- repo URL + commit sha
+- recording session id(s) and session file path(s)
+- kit dir path + kit level if reported
+- local check result (pass/fail per check)
+- anything the coordinator must know before bundling (e.g. prompt-file / parent-session needs, kit-level warning)
